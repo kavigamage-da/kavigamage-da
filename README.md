@@ -1,576 +1,327 @@
+ <!-- Replace the contents of your GitHub profile repository's README.md with this -->
+
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:07070A,20:111827,45:312E81,70:6D28D9,100:06B6D4&height=320&section=header&text=Kavindi%20Gamage&fontSize=60&fontColor=FFFFFF&animation=fadeIn&fontAlignY=35&desc=BUSINESS%20ANALYSIS%20%E2%80%A2%20DATA%20%E2%80%A2%20PRODUCT%20%E2%80%A2%20TECHNOLOGY&descAlignY=56&descSize=18&descColor=CBD5E1" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:020617,45:0F172A,100:0369A1&text=KAVINDI%20GAMAGE&fontSize=48&fontColor=FFFFFF&fontAlignY=38&desc=BUSINESS%20ANALYSIS%20%7C%20DATA%20ANALYTICS%20%7C%20PRODUCT%20THINKING&descSize=13&descAlignY=59&animation=fadeIn" width="100%" />
 
-<a href="https://kavindigamage.netlify.app/">
-<img src="https://img.shields.io/badge/🌐%20PORTFOLIO-EF4444?style=for-the-badge&labelColor=0B0B10"/>
+<a href="https://readme-typing-svg.demolab.com">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=3000&pause=900&color=38BDF8&center=true&vCenter=true&width=750&lines=Turning+business+problems+into+structured+solutions.;Translating+requirements+into+meaningful+outcomes.;Connecting+data%2C+processes%2C+and+technology.;Learning.+Building.+Analysing.+Improving." alt="Animated introduction" />
 </a>
-<a href="https://www.linkedin.com/in/kavindi-gamage-815049386">
-<img src="https://img.shields.io/badge/💼%20LINKEDIN-7C3AED?style=for-the-badge&labelColor=0B0B10"/>
-</a>
-<a href="mailto:kavigamage.da@gmail.com">
-<img src="https://img.shields.io/badge/✉️%20EMAIL-06B6D4?style=for-the-badge&labelColor=0B0B10"/>
-</a>
+
+<br/>
+
 <a href="https://github.com/kavigamage-da">
-<img src="https://img.shields.io/badge/🐙%20GITHUB-111827?style=for-the-badge&labelColor=0B0B10"/>
+  <img src="https://komarev.com/ghpvc/?username=kavigamage-da&style=for-the-badge&color=0F172A&label=PROFILE+VIEWS" alt="Profile views"/>
+</a>
+<a href="https://github.com/kavigamage-da?tab=followers">
+  <img src="https://img.shields.io/github/followers/kavigamage-da?style=for-the-badge&color=0369A1&label=FOLLOWERS" alt="GitHub followers"/>
+</a>
+<a href="https://github.com/kavigamage-da?tab=repositories">
+  <img src="https://img.shields.io/badge/OPEN%20SOURCE-EXPLORER-0F172A?style=for-the-badge&logo=github&logoColor=white" alt="Open source"/>
 </a>
 
 <br/><br/>
 
-<img src="https://komarev.com/ghpvc/?username=kavigamage-da&label=PROFILE%20VIEWS&color=7C3AED&style=for-the-badge"/>
-<img src="https://img.shields.io/github/followers/kavigamage-da?label=FOLLOWERS&style=for-the-badge&color=06B6D4&labelColor=0B0B10"/>
+**Business Analyst | Data Analytics | Requirements Engineering | Product Thinking**
 
-<br/><br/>
-
-<img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=21&duration=2800&pause=900&color=22D3EE&center=true&vCenter=true&width=900&lines=IT+Undergraduate+%7C+Business+Analysis+%7C+Data+%7C+Technology;Turning+problems+into+structured+solutions.;Technology+%C3%97+Business+%C3%97+Data+%C3%97+Product" alt="Typing animation"/>
+[Portfolio](https://kavindigamage.netlify.app/) · [LinkedIn](https://www.linkedin.com/in/kavindi-gamage-815049386) · [GitHub](https://github.com/kavigamage-da) · [Email](mailto:kavigamage.da@gmail.com)
 
 </div>
 
 ---
 
-## 👋 Hello, I'm Kavindi
+## About Me
 
-**BA (Hons) Information Technology Undergraduate · University of Ruhuna · Sri Lanka**
+I'm **Kavindi Gamage**, a final-year Information Technology undergraduate at the **University of Ruhuna, Sri Lanka**, with an expected graduation in **April 2027**.
 
-I explore how **business problems, data, technology, and product thinking** can come together to create practical solutions.
+I am interested in understanding how businesses operate, identifying problems, translating stakeholder needs into structured requirements, and using data and technology to support better decisions.
 
-My work spans four connected areas:
+My work brings together three connected disciplines:
 
-<div align="center">
+- **Business Analysis** — requirements elicitation, process modelling, documentation, gap analysis and acceptance criteria.
+- **Data Analytics** — SQL, Power BI, Excel, Python, data exploration and business intelligence.
+- **Product Thinking** — problem discovery, user needs, solution evaluation and decision support.
 
-|  💼 BUSINESS |  📊 DATA  |  💻 SOFTWARE |       🤖 AI      |
-| :----------: | :-------: | :----------: | :--------------: |
-| Requirements | Analytics | Web / Mobile | Machine Learning |
-|   Processes  |    KPIs   | Applications |  Explainability  |
-| Stakeholders |  Insights |  Prototypes  |     Research     |
+I enjoy working across the full problem-solving journey:
 
-</div>
+`Understand the problem → Analyse the process → Define requirements → Explore the data → Evaluate solutions → Communicate insights`
 
-I am especially interested in understanding **why a problem exists**, structuring what needs to be solved, using data where appropriate, and then translating the thinking into a practical digital solution.
-
-<div align="center">
-
-```text
-PROBLEM → UNDERSTAND → REQUIREMENTS / DATA / PROCESS → ANALYSE → DESIGN → BUILD → TEST → IMPROVE
-```
-
-</div>
+**My goal:** Build the analytical, technical and communication skills needed to contribute to impactful business and technology products.
 
 ---
 
-## ⚡ What I Bring
+## Professional Experience
 
-<table>
-<tr>
+### Business Analyst Intern — Quick Solutions International
 
-<td width="33%" valign="top">
+**October 2026 – Present** · Hybrid
 
-### 💼 Business Analysis
-**Understand the problem.**
+Contributing to business analysis activities for a **24/7 Mechanical Assistance System**.
 
-- Requirements Engineering
-- Stakeholder Analysis
-- User Stories
-- Acceptance Criteria
-- Process Modelling
-- KPI Design
-- Root Cause Analysis
-- MoSCoW Prioritisation
-- UAT
-- Solution Evaluation
+**Areas of involvement:**
+- Reviewing project sections to identify missing, inconsistent and unclear requirements.
+- Supporting functional and non-functional requirements documentation.
+- Working with Business Requirements Documents (BRDs) and Functional Requirements Documents (FRDs).
+- Structuring user stories and acceptance criteria.
+- Working with Roles & Permissions Matrices and Requirements Traceability Matrices (RTMs).
+- Supporting gap analysis and requirements consistency reviews.
 
-</td>
-
-<td width="33%" valign="top">
-
-### 📊 Data Analytics
-**Turn data into evidence.**
-
-- Exploratory Data Analysis
-- Business KPIs
-- Dashboard Design
-- Customer Analytics
-- Predictive Analysis
-- Data Quality
-- Temporal Validation
-- Python / Pandas
-- Power BI / DAX
-- SQL
-
-</td>
-
-<td width="33%" valign="top">
-
-### 💻 Software Development
-**Turn ideas into working products.**
-
-- HTML / CSS / JavaScript
-- Python
-- Kotlin / Android
-- Java
-- Responsive Interfaces
-- Application Development
-- APIs
-- Streamlit
-- Git / GitHub
-
-</td>
-
-</tr>
-</table>
+**Tools:** Jira · GitHub · Draw.io · Lucidchart · Excel
 
 ---
 
-## 🚀 Featured Work
+## Featured Projects
 
-### 💼 01 — RetailCo · Sales & Inventory Optimization
-**Business Analysis + Data Analytics + Decision Support**
+A selection of case studies demonstrating how I approach business problems through requirements, data analysis, process thinking and technology.
 
-A portfolio case study using a **synthetic FMCG dataset** to demonstrate an end-to-end business analysis and analytics workflow.
+### 01. RetailCo — Sales & Inventory Optimization
 
-<div align="center">
-
-| 📦 TRANSACTIONS |  💰 REVENUE |  📈 MARGIN | ⚠️ BELOW REORDER |
-| :-------------: | :---------: | :--------: | :---------------: |
-|   **100,000**   | **₹39.34M** | **20.02%** |      **1.62%**    |
-
-</div>
-
-**Business Analysis Workflow**
-
-```text
-Stakeholders → Business Questions → Requirements → KPI Framework
-→ Data Analysis → Root Cause Analysis → Solution Evaluation → UAT
-```
-
-**Key deliverables:** `Stakeholder Analysis` `Requirements` `User Stories` `Acceptance Criteria` `As-Is / To-Be` `KPI Framework` `Root Cause Analysis` `UAT`
-
-<div align="center">
 <a href="https://github.com/kavigamage-da/retail-sales-inventory-business-analysis">
-<img src="https://img.shields.io/badge/📂%20CASE%20STUDY-7C3AED?style=for-the-badge&labelColor=0B0B10"/>
+  <img src="https://img.shields.io/badge/VIEW%20PROJECT-REPOSITORY-0F172A?style=for-the-badge&logo=github&logoColor=white" />
 </a>
 <a href="https://retailco-sales-inventory.streamlit.app/">
-<img src="https://img.shields.io/badge/🚀%20LIVE%20DASHBOARD-06B6D4?style=for-the-badge&labelColor=0B0B10"/>
+  <img src="https://img.shields.io/badge/OPEN-LIVE%20DASHBOARD-0369A1?style=for-the-badge&logo=streamlit&logoColor=white" />
 </a>
-</div>
 
-> **Portfolio disclaimer:** RetailCo is a simulated case study using synthetic data. It does not represent a real client, production implementation, or realized business outcome.
+**Business Analysis · Python · Excel · Streamlit · Plotly**
+
+An end-to-end independent Business Analysis case study exploring sales performance, inventory visibility and operational decision support in a simulated FMCG retail environment.
+
+**Project scope**
+- Analysed 100,000 synthetic transaction records.
+- Developed business questions, stakeholder register and KPI framework.
+- Created business and functional requirements.
+- Documented user stories and acceptance criteria.
+- Modelled As-Is and To-Be processes.
+- Evaluated solution options and dashboard requirements.
+- Developed an interactive business intelligence dashboard.
+- Prepared UAT scenarios and test cases.
+
+**Dataset indicators**
+
+| Metric | Analysed value |
+|---|---:|
+| Transactions | 100,000 |
+| Revenue | ₹39.34M |
+| Units sold | 299,829 |
+| Gross margin | ₹7.87M |
+| Revenue-weighted margin | 20.02% |
+
+**Key analytical takeaway:** The analysis highlighted inventory exception visibility as a practical area for further business investigation. The 1.62% below-reorder figure represents transaction records below the recorded reorder level; it should not be interpreted as a stockout rate.
+
+<sub>Independent case study using synthetic data. No real client implementation or stakeholder validation is claimed. UAT scenarios were documented but not executed.</sub>
 
 ---
 
-### 📊 02 — E-Commerce Analytics · Customer Analytics & Predictive Modelling
-**Data Analytics + Customer Intelligence + Model Validation**
+### 02. Sri Lanka Telecom — Customer Churn Analytics & Retention Decision Support
 
-A customer analytics project exploring segmentation, churn, customer lifetime value, and predictive-model behaviour under temporal distribution shift.
+<a href="https://github.com/kavigamage-da/telecom-customer-churn-analytics-2026">
+  <img src="https://img.shields.io/badge/VIEW%20PROJECT-REPOSITORY-0F172A?style=for-the-badge&logo=github&logoColor=white" />
+</a>
 
-<div align="center">
+**Business Analysis · SQL · Power BI · DAX · Experiment Design**
 
-| 👥 CUSTOMERS | 💰 AT-RISK CLV |  🔥 CHURN | 🤖 STANDARD AUC |
-| :----------: | :------------: | :-------: | :--------------: |
-|  **10,000**  |    **$2.1M**   | **41.2%** |     **0.855**    |
+A business-focused churn analysis case study built around a practical retention question:
 
-</div>
+*When a retention team has limited weekly calling capacity, which customers should be prioritised — and how can the team test whether those calls make a difference?*
 
-**A key analytical finding**
+**Project scope**
+- Analysed 50,000 synthetic customer records.
+- Investigated churn patterns across contracts, tenure, customer tiers and engagement signals.
+- Developed 11 SQL queries for business analysis and customer prioritisation.
+- Created a high-risk customer definition using support tickets and inactivity.
+- Designed a weekly retention call list.
+- Prepared a metric dictionary, BRD, RACI, user stories and UAT cases.
+- Developed BPMN As-Is and To-Be models, a context diagram and use cases.
+- Designed a Call vs Holdout experiment to evaluate retention effectiveness.
 
-```text
-Random / Standard Validation → AUC 0.855 → Out-of-Time Test → AUC 0.494 → Distribution Shift Revealed
-```
+**Selected findings**
 
-The project goes beyond a single model score by examining how predictive performance changes when evaluated against a later time period.
+| Finding | Result |
+|---|---:|
+| Overall churn | 13.5% |
+| Month-to-Month churn | 17.3% |
+| Annual contract churn | 8.8–9.0% |
+| Churn with 3+ tickets and 30+ days inactive | 42.3% |
+| Churn with neither signal | 8.2% |
+| Active customers in proposed call list | 783 |
 
-<div align="center">
+**Decision-support insight:** The proposed prioritisation rule identified 783 active customers with both high support-ticket volume and extended inactivity. Their recorded monthly spend was approximately LKR 51,001 — a prioritisation context, not guaranteed recoverable revenue.
+
+**Experiment design:** A randomised Call vs Holdout test was proposed, with 90-day active rate as the primary metric. The experiment has not been conducted.
+
+<sub>Uses simulated customer data. Findings are associations within the dataset, not proof of causation or a deployed churn prediction model. The analysis also includes a comparison against the IBM Telco dataset, with validation limited to fields available in both datasets.</sub>
+
+---
+
+### 03. E-Commerce Customer Analytics & Churn Modelling
+
 <a href="https://github.com/kavigamage-da/ecommerce-data-analytics">
-<img src="https://img.shields.io/badge/📂%20REPOSITORY-7C3AED?style=for-the-badge&labelColor=0B0B10"/>
+  <img src="https://img.shields.io/badge/VIEW%20PROJECT-REPOSITORY-0F172A?style=for-the-badge&logo=github&logoColor=white" />
 </a>
 <a href="https://kavigamage-da-ecommerce.streamlit.app">
-<img src="https://img.shields.io/badge/🚀%20LIVE%20APP-06B6D4?style=for-the-badge&labelColor=0B0B10"/>
+  <img src="https://img.shields.io/badge/OPEN-LIVE%20APP-0369A1?style=for-the-badge&logo=streamlit&logoColor=white" />
 </a>
-</div>
+
+**Python · Pandas · Machine Learning · Customer Segmentation · Streamlit**
+
+An analytics project exploring customer behaviour, churn risk and customer lifetime value.
+
+**Project highlights**
+- Analysed 10,000 synthetic customer records.
+- Explored customer segmentation and churn patterns.
+- Investigated customer lifetime value at risk.
+- Developed predictive modelling workflows.
+- Evaluated model performance using standard and out-of-time validation.
+
+**Selected metrics**
+- Customer churn: 41.2%
+- Customer lifetime value at risk: $2.1M
+- Standard validation AUC: 0.855
+- Out-of-time validation AUC: 0.494
+
+**Key takeaway:** Strong standard validation performance does not necessarily indicate reliable performance on future customer data. Temporal validation revealed a substantial generalisation challenge.
 
 ---
 
-## 📊 Data Analytics Portfolio
-
-<table>
-<tr>
-
-<td width="50%" valign="top">
-
-**🚚 Supply Chain KPI Intelligence**
-*Analytics · KPIs · Dashboard · Decision Support*
-
-Exploring supply-chain performance through structured KPI analysis and visual reporting.
-
-<a href="https://github.com/kavigamage-da/supply-chain-kpi">
-<img src="https://img.shields.io/badge/VIEW%20PROJECT-7C3AED?style=flat-square"/>
-</a>
-
----
-
-**📱 Telecom Customer Churn Analysis**
-*Customer Analytics · Churn · Insights*
-
-Analysing customer behaviour and churn patterns to connect data findings with business questions.
-
-<a href="https://github.com/kavigamage-da/customer-churn-analysis-telecom-lk">
-<img src="https://img.shields.io/badge/VIEW%20PROJECT-06B6D4?style=flat-square"/>
-</a>
-
-</td>
-
-<td width="50%" valign="top">
-
-**☁️ Databricks Sales Analytics**
-*Analytics · Modern Data Platform · BI*
-
-Exploring sales analytics and modern data workflows using the Databricks ecosystem.
-
-<a href="https://github.com/kavigamage-da/databricks-sales-analytics">
-<img src="https://img.shields.io/badge/VIEW%20PROJECT-EF4444?style=flat-square"/>
-</a>
-
----
-
-**📡 Dialog Axiata Due Diligence**
-*Business Research · Market Analysis · Data*
-
-A structured analytical case study exploring business and market considerations in the telecommunications domain.
-
-<a href="https://github.com/kavigamage-da/dialog-axiata-due-diligence">
-<img src="https://img.shields.io/badge/VIEW%20PROJECT-7C3AED?style=flat-square"/>
-</a>
-
-</td>
-
-</tr>
-</table>
-
----
-
-## 💻 Software Development & Digital Products
-
-> These projects represent my **software-development and product-building side** — separate from my BA and Data Analytics work.
-
-<table>
-<tr>
-
-<td width="50%" valign="top">
-
-### ♻️ WasteFlow
-**Web Application · Digital Product · Software Development**
-
-A software project focused on creating a digital workflow for waste-management operations and information handling.
-
-**Focus:** `Web Development` `UI` `Workflow` `System Design`
-
-<a href="https://github.com/kavigamage-da/wasteflow">
-<img src="https://img.shields.io/badge/📂%20REPOSITORY-7C3AED?style=for-the-badge&labelColor=0B0B10"/>
-</a>
-
-</td>
-
-<td width="50%" valign="top">
-
-### 📄 ResumeCraft
-**Digital Product · Web Development · Application**
-
-A practical software project focused on creating and managing resumes through a digital resume-building workflow.
-
-**Focus:** `Frontend` `Web Development` `Application Logic` `UI`
-
-<a href="https://github.com/kavigamage-da/ResumeCraft">
-<img src="https://img.shields.io/badge/📂%20REPOSITORY-06B6D4?style=for-the-badge&labelColor=0B0B10"/>
-</a>
-
-</td>
-
-</tr>
-
-<tr>
-
-<td width="50%" valign="top">
-
-### 🏥 CareFlow
-**Android Application · Kotlin · Healthcare Workflow**
-
-An Android application exploring digital workflows across different healthcare roles — reception, triage, doctor consultation, laboratory, pharmacy, billing, and operational reporting.
-
-**Technology:** `Kotlin` `Jetpack Compose` `Room` `Material 3`
-
-**Application roles include:** `Patient` · `Reception` · `Queue` · `Doctor` · `Lab` · `Pharmacy` · `Cashier` · `Admin`
-
-<a href="https://github.com/kavigamage-da/CareFlow">
-<img src="https://img.shields.io/badge/📂%20REPOSITORY-EF4444?style=for-the-badge&labelColor=0B0B10"/>
-</a>
-
-</td>
-
-<td width="50%" valign="top">
-
-### 🧩 Software Mindset
-
-I enjoy taking an idea from:
-
-**Problem → Concept → Interface → Workflow → Prototype**
-
-and learning through implementation.
-
-My software projects complement my analytical work by helping me understand how requirements and ideas become actual digital products.
-
-</td>
-
-</tr>
-</table>
-
----
-
-## 🤖 AI / Research
-
-### 🎓 Scholarship Eligibility Prediction & Decision Analysis
-**Final-Year Research Project**
-
-**An AI-Based Explainable Machine Learning Framework for Scholarship Eligibility Prediction and Decision Analysis**
-
-My final-year research explores an **explainable machine-learning decision-support framework** for experimental scholarship eligibility prediction.
-
-**Research Architecture**
-
-```text
-UCI Educational Dataset → Data Preparation → Experimental Proxy Eligibility
-→ Machine Learning Models → Fairness-Aware Evaluation → SHAP + LIME
-→ Human-in-the-Loop Decision Support
-```
-
-**Research technologies**
-
-<img src="https://img.shields.io/badge/Logistic%20Regression-7C3AED?style=flat-square"/>
-<img src="https://img.shields.io/badge/Random%20Forest-06B6D4?style=flat-square"/>
-<img src="https://img.shields.io/badge/XGBoost-EF4444?style=flat-square"/>
-<img src="https://img.shields.io/badge/SHAP-7C3AED?style=flat-square"/>
-<img src="https://img.shields.io/badge/LIME-06B6D4?style=flat-square"/>
-<img src="https://img.shields.io/badge/Fairness%20Evaluation-EF4444?style=flat-square"/>
-
-The research uses the **UCI Predict Students' Dropout and Academic Success dataset**, containing **4,424 anonymized records**.
-
-The eligibility labels are experimental proxy labels based on available academic and socioeconomic indicators. They are **not actual scholarship eligibility decisions**.
+### 04. Explainable AI — Scholarship Eligibility Prediction & Decision Analysis
 
 <a href="https://github.com/kavigamage-da/final-year-research-scholarship-xai">
-<img src="https://img.shields.io/badge/🔬%20RESEARCH%20REPOSITORY-7C3AED?style=for-the-badge&labelColor=0B0B10"/>
+  <img src="https://img.shields.io/badge/VIEW%20RESEARCH-REPOSITORY-0F172A?style=for-the-badge&logo=github&logoColor=white" />
 </a>
 
----
+**Final-Year Research · Machine Learning · Explainable AI · SHAP · LIME**
 
-## 🧠 How I Think
+Research project exploring an explainable machine learning framework for scholarship eligibility prediction and decision support.
 
-<div align="center">
+**Research focus**
+- Investigating an anonymised dataset of 4,424 student records.
+- Exploring Logistic Regression, Random Forest and XGBoost.
+- Applying SHAP and LIME to interpret model decisions.
+- Considering fairness-aware evaluation.
+- Exploring human-in-the-loop decision support.
 
-<img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=20&duration=2600&pause=1100&color=A78BFA&center=true&vCenter=true&width=850&lines=Start+with+the+problem%2C+not+the+technology.;Understand+the+people%2C+process%2C+data%2C+and+constraints.;Build%2C+test%2C+learn%2C+and+improve." />
+**Research objective:** Make model outputs more interpretable and support transparent, evidence-informed decision analysis.
 
-</div>
-
-<div align="center">
-
-| 🔎 | 👥 | 📊 | 🧩 | 💻 | 🔄 |
-|:---:|:---:|:---:|:---:|:---:|:---:|
-| **Understand**<br>Context | **Discover**<br>Needs | **Analyse**<br>Evidence | **Design**<br>Solutions | **Build**<br>Prototype | **Improve**<br>Learn |
-
-</div>
+<sub>Eligibility labels are experimental proxy labels derived from available academic and socioeconomic indicators. They are not actual scholarship eligibility decisions.</sub>
 
 ---
 
-## 🛠️ Technical Toolkit
+## Additional Projects
 
-<div align="center">
-
-**🌐 Front-End**
-
-<img src="https://skillicons.dev/icons?i=html,css,js"/>
-
-`HTML` `CSS` `JavaScript` `Responsive UI`
-
-**🐍 Programming & Application Development**
-
-<img src="https://skillicons.dev/icons?i=python,java,kotlin,androidstudio"/>
-
-`Python` `Java` `Kotlin` `Android`
-
-**📊 Data & Analytics**
-
-<img src="https://skillicons.dev/icons?i=python,mysql"/>
-
-`Pandas` `Jupyter` `Power BI` `DAX` `SQL` `Data Analysis`
-
-**🔧 Tools**
-
-<img src="https://skillicons.dev/icons?i=git,github,vscode,androidstudio"/>
-
-`Git` `GitHub` `VS Code` `Android Studio` `Streamlit`
-
-</div>
+| Project | Focus | Repository |
+|---|---|---|
+| Supply Chain KPI Intelligence | Automated data pipeline, KPI reporting and dashboard delivery | [View](https://github.com/kavigamage-da/supply-chain-kpi) |
+| Databricks Sales Analytics | Sales analytics and modern data workflows | [View](https://github.com/kavigamage-da/databricks-sales-analytics) |
+| Dialog Axiata Due Diligence | Financial and business research analysis | [View](https://github.com/kavigamage-da/dialog-axiata-due-diligence) |
+| Telecom Customer Churn Analysis | Customer behaviour and churn analysis | [View](https://github.com/kavigamage-da/customer-churn-analysis-telecom-lk) |
+| Superstore Sales Analytics | Sales performance and business intelligence | [View](https://github.com/kavigamage-da/superstore-sales-analytics) |
+| Power BI Sales Analytics | Dashboard development and sales reporting | [View](https://github.com/kavigamage-da/powerbi-sales-analytics) |
+| WasteFlow | Waste-management workflow application | [View](https://github.com/kavigamage-da/wasteflow) |
+| ResumeCraft | Digital resume builder | [View](https://github.com/kavigamage-da/ResumeCraft) |
+| CareFlow | Android application using Kotlin and Jetpack Compose | [View](https://github.com/kavigamage-da/CareFlow) |
 
 ---
 
-## 💼 BA Toolkit
+## Skills & Technologies
 
-<div align="center">
+### Business Analysis
 
-<img src="https://img.shields.io/badge/Requirements%20Engineering-7C3AED?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Stakeholder%20Analysis-06B6D4?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/User%20Stories-EF4444?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Acceptance%20Criteria-7C3AED?style=for-the-badge"/>
+![Requirements Engineering](https://img.shields.io/badge/Requirements%20Engineering-0F172A?style=flat-square)
+![BRD](https://img.shields.io/badge/BRD%20%2F%20FRD-0F172A?style=flat-square)
+![User Stories](https://img.shields.io/badge/User%20Stories-0F172A?style=flat-square)
+![Acceptance Criteria](https://img.shields.io/badge/Acceptance%20Criteria-0F172A?style=flat-square)
+![Process Modelling](https://img.shields.io/badge/Process%20Modelling-0F172A?style=flat-square)
+![Gap Analysis](https://img.shields.io/badge/Gap%20Analysis-0F172A?style=flat-square)
+![UAT](https://img.shields.io/badge/UAT%20Planning-0F172A?style=flat-square)
+![RTM](https://img.shields.io/badge/RTM-0F172A?style=flat-square)
 
-<img src="https://img.shields.io/badge/Process%20Modelling-06B6D4?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/KPI%20Design-EF4444?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Root%20Cause%20Analysis-7C3AED?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/MoSCoW-06B6D4?style=for-the-badge"/>
+### Data & Analytics
 
-<img src="https://img.shields.io/badge/UAT-EF4444?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Solution%20Evaluation-7C3AED?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Product%20Thinking-06B6D4?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Data%20Analysis-EF4444?style=for-the-badge"/>
+![SQL](https://img.shields.io/badge/SQL-0369A1?style=flat-square&logo=postgresql&logoColor=white)
+![Python](https://img.shields.io/badge/Python-0369A1?style=flat-square&logo=python&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power%20BI-0369A1?style=flat-square&logo=powerbi&logoColor=white)
+![Excel](https://img.shields.io/badge/Excel-0369A1?style=flat-square&logo=microsoftexcel&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-0369A1?style=flat-square&logo=pandas&logoColor=white)
+![Plotly](https://img.shields.io/badge/Plotly-0369A1?style=flat-square&logo=plotly&logoColor=white)
 
-</div>
+### Tools & Platforms
 
----
-
-## 📈 GitHub Analytics
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=kavigamage-da&show_icons=true&theme=tokyonight&bg_color=0B0B10&title_color=22D3EE&icon_color=7C3AED&text_color=CBD5E1&border_color=312E81&hide_border=false" width="49%"/>
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=kavigamage-da&theme=tokyonight&background=0B0B10&stroke=312E81&ring=7C3AED&fire=06B6D4&currStreakLabel=22D3EE&hide_border=false" width="49%"/>
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kavigamage-da&layout=compact&theme=tokyonight&bg_color=0B0B10&title_color=22D3EE&text_color=CBD5E1&border_color=312E81&hide_border=false" width="49%"/>
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=kavigamage-da&theme=tokyo-night&bg_color=0B0B10&color=22D3EE&line=7C3AED&point=06B6D4&hide_border=true" width="49%"/>
-
-</div>
-
-<div align="center">
-<img src="https://github-profile-trophy.vercel.app/?username=kavigamage-da&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8&row=1"/>
-</div>
+![Jira](https://img.shields.io/badge/Jira-0F172A?style=flat-square&logo=jira&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-0F172A?style=flat-square&logo=github&logoColor=white)
+![Draw.io](https://img.shields.io/badge/Draw.io-0F172A?style=flat-square)
+![Lucidchart](https://img.shields.io/badge/Lucidchart-0F172A?style=flat-square)
+![Streamlit](https://img.shields.io/badge/Streamlit-0F172A?style=flat-square&logo=streamlit&logoColor=white)
+![Databricks](https://img.shields.io/badge/Databricks-0F172A?style=flat-square&logo=databricks&logoColor=white)
 
 ---
 
-## 🏆 GitHub Highlights
+## GitHub Activity
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/🏆%20YOLO-Achievement-7C3AED?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/⚡%20Quickdraw-Achievement-06B6D4?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/🔀%20First%20Pull%20Request-Achievement-EF4444?style=for-the-badge"/>
+<a href="https://github.com/kavigamage-da">
+  <img height="180" src="https://github-readme-stats.vercel.app/api?username=kavigamage-da&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&include_all_commits=true" alt="GitHub statistics"/>
+</a>
+<a href="https://github.com/kavigamage-da">
+  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kavigamage-da&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top languages"/>
+</a>
 
-</div>
+<br/>
 
-**🔀 First Pull Request**
-Merged documentation contribution to the `netflix-content-analysis` repository.
-**Branch:** `docs/improve-project-readme` · **Commit:** `3158b20` — `docs: add project objectives to README`
-
-**💬 GitHub Community**
-Participated in a GitHub Community discussion by contributing to an AI/ML learning-roadmap discussion.
-
-> I prefer showing **real projects, research, contributions, and learning** rather than artificial activity metrics.
-
----
-
-## 🌱 Currently Exploring
-
-<table>
-<tr>
-
-<td width="33%" align="center">
-
-**💼 Business Analysis**
-
-Requirements
-Process Modelling
-Product Discovery
-Solution Evaluation
-
-</td>
-
-<td width="33%" align="center">
-
-**📊 Data & AI**
-
-Business Analytics
-Predictive Modelling
-Explainable AI
-Fairness-Aware ML
-
-</td>
-
-<td width="33%" align="center">
-
-**🚀 Product & Technology**
-
-Digital Products
-Problem Discovery
-Software Development
-Decision Support
-
-</td>
-
-</tr>
-</table>
-
----
-
-## 🎓 Education
-
-**University of Ruhuna — Sri Lanka**
-**BA (Hons) Information Technology**
-`Final-Year Undergraduate` · **Expected Graduation:** April 2027
-
-**Relevant Areas:** `Software Engineering` · `Database Systems` · `OOP` · `Project Management` · `Research Methods` · `Machine Learning & Image Processing` · `Mobile Application Development`
-
----
-
-## 🎯 What I'm Looking For
-
-I'm interested in opportunities where I can continue developing across:
-
-<div align="center">
-
-### 💼 Business Analysis &nbsp;·&nbsp; 📊 Data Analytics &nbsp;·&nbsp; 🚀 Product Thinking &nbsp;·&nbsp; 💻 Software & Technology
-
-</div>
-
-I'm particularly interested in environments where I can work with **real problems, people, processes, data, and technology** while continuing to learn and contribute.
-
----
-
-## 🌐 Let's Connect
-
-<div align="center">
-
-<img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=22&duration=3000&pause=1000&color=22D3EE&center=true&vCenter=true&width=800&lines=Technology+%C3%97+Business+%C3%97+Data+%C3%97+Product;Let's+build+something+meaningful." />
+<img src="https://streak-stats.demolab.com?user=kavigamage-da&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" width="70%"/>
 
 <br/><br/>
 
-<a href="https://kavindigamage.netlify.app/">
-<img src="https://img.shields.io/badge/🌐%20EXPLORE%20PORTFOLIO-EF4444?style=for-the-badge&labelColor=0B0B10"/>
-</a>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=kavigamage-da&theme=tokyo-night&hide_border=true&area=true" alt="GitHub activity graph" width="100%"/>
+
+</div>
+
+---
+
+## Contribution Snake
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/kavigamage-da/kavigamage-da/output/github-contribution-grid-snake-dark.svg" alt="Animated GitHub contribution snake" width="100%"/>
+
+</div>
+
+---
+
+## Community & Collaboration
+
+- Contributed a documentation improvement to the `netflix-content-analysis` project, adding project objectives to its README.
+- Participated in a GitHub Community discussion about AI/ML learning roadmaps.
+- Interested in collaborative projects involving business analysis, data analytics, software development and product improvement.
+
+---
+
+## Let's Connect
+
+I'm interested in connecting with people working in **Business Analysis, Data Analytics, Product Management, Requirements Engineering and Technology**.
+
+Whether it's sharing ideas, discussing projects, collaborating or exploring opportunities, feel free to reach out.
+
+<div align="center">
+
 <a href="https://www.linkedin.com/in/kavindi-gamage-815049386">
-<img src="https://img.shields.io/badge/💼%20CONNECT%20ON%20LINKEDIN-7C3AED?style=for-the-badge&labelColor=0B0B10"/>
+  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 <a href="mailto:kavigamage.da@gmail.com">
-<img src="https://img.shields.io/badge/✉️%20SEND%20AN%20EMAIL-06B6D4?style=for-the-badge&labelColor=0B0B10"/>
+  <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+<a href="https://kavindigamage.netlify.app/">
+  <img src="https://img.shields.io/badge/Portfolio-Explore-0369A1?style=for-the-badge&logo=googlechrome&logoColor=white"/>
+</a>
+<a href="https://github.com/kavigamage-da">
+  <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
 <br/><br/>
 
-**Explore the repositories. Read the analysis. Follow the thinking.**
+**Turning questions into insights. Turning requirements into solutions.**
 
-</div>
-
----
-
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,35:312E81,70:111827,100:07070A&height=150&section=footer&animation=fadeIn"/>
-
-### `Kavindi Gamage`
-**IT Undergraduate · Business Analysis · Data Analytics · Product Thinking · Technology**
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0369A1,50:0F172A,100:020617&height=120&section=footer" width="100%"/>
 
 </div>
